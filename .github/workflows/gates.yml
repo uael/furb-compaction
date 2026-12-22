@@ -15,7 +15,7 @@ permissions:
 
 env:
   # The commit of furb that the kit is proven on. Move it when the kit needs a newer engine.
-  FURB: "541e2d2347296686ebad698058dea3e49cafdb95"
+  FURB: "56c16c6a5218920e4f6d57fd39ce210f9f6cb100"
   UV_VERSION: "0.14.0"
 
 jobs:
